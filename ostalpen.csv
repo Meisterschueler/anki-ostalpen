@@ -1,0 +1,76 @@
+id;lage;name;berg;nachbarn
+1;Nördliche Ostalpen;Bregenzerwaldgebirge;Glatthorn;Allgäuer Alpen (O), Lechquellengebirge (SO), Rätikon (S)
+2;Nördliche Ostalpen;Allgäuer Alpen;Großer Krottenkopf;Bregenzerwaldgebirge (W), Lechquellengebirge (SW), Lechtaler Alpen (SO), Ammergauer Alpen (O)
+3a;Nördliche Ostalpen;Lechquellengebirge;Untere Wildgrubenspitze,Bregenzerwaldgebirge (NW), Allgäuer Alpen (NO), Lechtaler Alpen (O), Verwall (SO), Rätikon (SW)
+3b;Nördliche Ostalpen;Lechtaler Alpen;Parseierspitze; Allgäuer Alpen (N), Ammergauer Alpen (NO), Wettersteingebirge und Mieminger Kette (O), Öztaler Alpen (SO), Samnaungruppe (S), Verwall (SW), Lechquellengebirge (W)
+4;Nördliche Ostalpen;Wettersteingebirge und Mieminger Kette;Zugspitze,Hochplattig;Bayerische Voralpen (NO), Karwendel (O), Stubaier Alpen (S), Ötztaler Alpen (SW), Lechtaler Alpen (W), Ammergauer Alpen (NW)
+5;Nördliche Ostalpen;Karwendel;Birkkarspitze; Bayerische Voralpen (N), Brandenberger Alpen (Rofangebirge) (O), Tuxer Alpen (SO), Stubaier Alpen (SW), Wettersteingebirge und Mieminger Kette (W)
+6;Nördliche Ostalpen;Brandenberger Alpen (Rofangebirge);Hochiss;Bayerische Voralpen (N), Kaisergebirge (O), Kitzbühler Alpen (SO), Tuxer Alpen (SW), Karwendel (W)
+7a;Nördliche Ostalpen;Ammergauer Alpen;Daniel;Bayerische Voralpen (O), Wettersteingebirge und Mieminger Kette (SO), Lechtaler Alpen (SW), Allgäuer Alpen (W)
+7b;Nördliche Ostalpen;Bayerische Voralpen;Krottenkopf
+8;Nördliche Ostalpen;Kaisergebirge;Elmauer Halt
+9;Nördliche Ostalpen;Loferer und Leoganger Steinberge;Birnhorn,Großes Ochsenhorn
+10;Nördliche Ostalpen;Berchtesgadener Alpen;Hochkönig
+11;Nördliche Ostalpen;Chiemgauer Alpen;Sonntagshorn
+12;Nördliche Ostalpen;Salzburger Schieferalpen;Hundstein
+13;Nördliche Ostalpen;Tennengebirge;Raucheck
+14;Nördliche Ostalpen;Dachsteingebirge;Hoher Dachstein
+15;Nördliche Ostalpen;Totes Gebirge;Großer Priel
+16;Nördliche Ostalpen;Ennstaler Alpen;Hochtor
+17a;Nördliche Ostalpen;Salzkammergut-Berge;Gamsfeld
+17b;Nördliche Ostalpen;Oberösterreichische Voralpen;Hoher Nock
+18;Nördliche Ostalpen;Hochschwabgruppe;Hochschwab
+19;Nördliche Ostalpen;Mürzsteger Alpen;Hohe Veitsch
+20;Nördliche Ostalpen;Rax-Schneeberg-Gruppe;Klosterwappen
+21;Nördliche Ostalpen;Ybbstaler Alpen;Hochstadl
+22;Nördliche Ostalpen;Türnitzer Alpen;Großer Sulzberg
+23;Nördliche Ostalpen;Gutensteiner Alpen;Reisalpe
+24;Nördliche Ostalpen;Wienerwald;Schöpfl
+25;Zentrale Ostalpen;Rätikon;Schesaplana
+26;Zentrale Ostalpen;Silvretta;Piz Linard
+27;Zentrale Ostalpen;Samnaungruppe;Muttler
+28;Zentrale Ostalpen;Verwall;Hoher Riffler
+29;Zentrale Ostalpen;Sesvennagruppe;Piz Sesvenna
+30;Zentrale Ostalpen;Ötztaler Alpen;Wildspitze
+31;Zentrale Ostalpen;Stubaier Alpen;Zuckerhütl
+32;Zentrale Ostalpen;Sarntaler Alpen;Hirzer
+33;Zentrale Ostalpen;Tuxer Alpen;Lizumer Reckner
+34;Zentrale Ostalpen;Kitzbüheler Alpen;Kreuzjoch
+35;Zentrale Ostalpen;Zillertaler Alpen;Hochfeiler
+36;Zentrale Ostalpen;Venedigergruppe;Großvenediger
+37;Zentrale Ostalpen;Rieserfernergruppe;Hochgall
+38;Zentrale Ostalpen;Villgratner Berge;Weiße Spitze
+39;Zentrale Ostalpen;Granatspitzgruppe;Großer Muntanitz
+40;Zentrale Ostalpen;Glocknergruppe;Großglockner
+41;Zentrale Ostalpen;Schobergruppe;Petzeck
+42;Zentrale Ostalpen;Goldberggruppe;Hocharn
+43;Zentrale Ostalpen;Kreuzeckgruppe;Mölltaler Polinik
+44;Zentrale Ostalpen;Ankogelgruppe;Hochalmspitze
+45a;Zentrale Ostalpen;Radstädter Tauern;Weißeck
+45b;Zentrale Ostalpen;Schladminger Tauern;Hochgolling
+45c;Zentrale Ostalpen;Rottenmanner und Wölzer Tauern;Rettlkirchspitze
+45d;Zentrale Ostalpen;Seckauer Tauern;Geierhaupt
+46a;Zentrale Ostalpen;Gurktaler Alpen;Eisenhut
+46b;Zentrale Ostalpen;Lavanttaler Alpen;Zirbitzkogel
+47;Zentrale Ostalpen;Randgebirge östlich der Mur;Stuhleck
+48a;Südliche Ostalpen;Ortler-Alpen;Ortler
+48b;Südliche Ostalpen;Sobretta-Gavia-Gruppe;MOnte Sobretta
+48c;Südliche Ostalpen;Nonsberggruppe;Laugenspitze
+49;Südliche Ostalpen;Adamello-Presanella-Alpen;Presanella
+50;Südliche Ostalpen;Gardaseeberge;Monte Cadria
+51;Südliche Ostalpen;Brentagruppe;Cima Brenta
+52;Südliche Ostalpen;Dolomiten;Marmolata
+53;Südliche Ostalpen;Fleimstaler Alpen;Cima d’Asta
+54;Südliche Ostalpen;Vizentiner Alpen;Cima Dodici
+56;Südliche Ostalpen;Gailtaler Alpen;Große Sandspitze
+57a;Südliche Ostalpen;Karnischer Hauptkamm;Hohe Warte
+57b;Südliche Ostalpen;Südliche Karnische Alpen;Cima dei Preti
+58;Südliche Ostalpen;Julische Alpen;Triglav
+59;Südliche Ostalpen;Karawanken und Bachergebirge;Hochstuhl/Črni Vrh
+60;Südliche Ostalpen;Steiner Alpen;Grintovec
+63;Westliche Ostalpen;Plessur-Alpen;Aroser Rothorn
+64;Westliche Ostalpen;Plattagruppe;Piz Platta
+65;Westliche Ostalpen;Albula-Alpen;Piz Kesch
+66;Westliche Ostalpen;Bernina-Alpen;Pitz Bernina
+67;Westliche Ostalpen;Livigno-Alpen;Cima de’ Piazzi
+68;Westliche Ostalpen;Bergamasker Alpen;Pizzo di Coca
